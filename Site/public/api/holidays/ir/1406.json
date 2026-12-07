@@ -1,7 +1,7 @@
 {
   "year": 1406,
   "source": "holidayapi.ir",
-  "fetched": "2026-10-15",
+  "fetched": "2026-12-07",
   "holidays": [
     {
       "key": "ir.sadiq",
@@ -17,6 +17,14 @@
     },
     {
       "key": "ir.tasua",
+      "p": "1406-03-24"
+    },
+    {
+      "key": "ir.tasua",
+      "p": "1406-03-25"
+    },
+    {
+      "key": "ir.ashura",
       "p": "1406-03-25"
     },
     {
@@ -45,6 +53,10 @@
     },
     {
       "key": "ir.fatima",
+      "p": "1406-08-11"
+    },
+    {
+      "key": "ir.fatima",
       "p": "1406-08-12"
     },
     {
@@ -58,6 +70,10 @@
     {
       "key": "ir.mahdi",
       "p": "1406-10-23"
+    },
+    {
+      "key": "ir.ali-martyrdom",
+      "p": "1406-11-28"
     },
     {
       "key": "ir.ali-martyrdom",
